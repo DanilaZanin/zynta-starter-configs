@@ -1,0 +1,14 @@
+{
+  "openaiBaseUrl": "https://zynta.app/v1",
+  "openaiApiKey": "YOUR_ZYNTA_API_KEY",
+  "overrideOpenAIBaseUrl": true,
+  "models": [
+    "deepseek-v4-flash",
+    "gpt-6-luna",
+    "claude-sonnet-5.5",
+    "claude-opus-5.5",
+    "deepseek-v4.1-flash-free",
+    "gemini-3.8-flash-free"
+  ],
+  "notes": "Paste Base URL and API key in Cursor Settings -> Models -> Override OpenAI Base URL. Add model IDs from PRICING.md."
+}

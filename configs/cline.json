@@ -1,0 +1,13 @@
+{
+  "apiProvider": "openai",
+  "openAiBaseUrl": "https://zynta.app/v1",
+  "openAiApiKey": "YOUR_ZYNTA_API_KEY",
+  "openAiModelId": "deepseek-v4-flash",
+  "openAiHeaders": {},
+  "fallbackModels": [
+    "gpt-6-luna",
+    "claude-sonnet-5.5",
+    "deepseek-v4.1-flash-free"
+  ],
+  "notes": "Compatible with Cline and Roo Code. Choose API Provider: OpenAI Compatible."
+}
