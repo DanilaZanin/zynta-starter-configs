@@ -1,6 +1,6 @@
 # Zynta live pricing
 
-Snapshot date: `2026-12-25` (FX reference: `1 USD = 97.00 RUB` from `/api/models/public-catalog`).
+Snapshot date: `2026-12-28` (FX reference: `1 USD = 97.00 RUB` from `/api/models/public-catalog`).
 
 - Active models total: **69** (47 paid, 22 free)
 - Public text catalog entries: **55** (33 paid, 22 free)
